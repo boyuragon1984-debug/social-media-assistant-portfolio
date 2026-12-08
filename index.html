@@ -19,7 +19,19 @@ section{padding:44px 22px}.section{max-width:1000px;margin:auto}h2{font-size:28p
 .alt{background:white}.number{font-size:34px;font-weight:bold;color:var(--blue)}
 a.button{display:inline-block;background:#fff;color:var(--navy);padding:12px 18px;border-radius:8px;text-decoration:none;font-weight:bold;margin:8px 8px 0 0}
 a.link{color:var(--blue);font-weight:bold}footer{padding:28px 22px;background:var(--navy);color:#dce7f7;text-align:center}
-small{color:var(--muted)}@media(max-width:600px){header{padding-top:46px}section{padding:34px 18px}}
+small{color:var(--muted)}
+.calendar-wrap{margin-top:26px;background:#fff;border:1px solid #cbd5e1;border-radius:12px;overflow:hidden;box-shadow:0 5px 18px #10233f0a}
+.calendar-top{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap;padding:16px 18px;background:#f8fafc;border-bottom:1px solid #dbe3ec}
+.calendar-top strong{color:#17243a}.calendar-top span{font-size:13px;color:#607086}
+.sheet-scroll{overflow-x:auto}.sheet{width:100%;min-width:940px;border-collapse:collapse;font-size:13px;line-height:1.45}
+.sheet th{background:#eaf1f8;color:#263b55;font-weight:700;text-align:left;padding:11px 10px;border:1px solid #d5dee8;white-space:nowrap}
+.sheet td{padding:11px 10px;border:1px solid #e1e7ee;vertical-align:top;background:#fff}
+.sheet tbody tr:nth-child(even) td{background:#fbfdff}
+.sheet .date{font-weight:700;white-space:nowrap;color:#193b69}.sheet .platform{font-weight:700;white-space:nowrap}
+.status{display:inline-block;padding:4px 8px;border-radius:5px;font-size:11px;font-weight:700;white-space:nowrap}
+.status.planned{background:#fff2cc;color:#805b00}.status.ready{background:#dceeff;color:#14518a}.status.review{background:#eee5ff;color:#5a3692}
+.sheet-note{padding:12px 16px;color:#607086;font-size:12px;background:#f8fafc;border-top:1px solid #e1e7ee}
+@media(max-width:600px){header{padding-top:46px}section{padding:34px 18px}}
 </style>
 </head>
 <body>
@@ -47,10 +59,24 @@ small{color:var(--muted)}@media(max-width:600px){header{padding-top:46px}section
 <div class="grid">
 <div class="card"><h3>Sunrise Bakeshop Canva Design</h3><p>Sample promotional visual created as a design practice project.</p></div>
 <div class="card"><h3>AI Drama Video – CapCut</h3><p>Personal creative video project using AI-generated visuals and CapCut editing.</p></div>
-<div class="card"><h3>Sample Content Calendar</h3><p>Practice calendar showing how weekly social media content can be organized.</p><p><a class="link" href="samples/content-calendar-demo.csv">View / download sample</a></p></div>
+<div class="card"><h3>Excel-Style Content Calendar</h3><p>A spreadsheet-style weekly planner with dates, times, platforms, captions and posting status.</p><p><a class="link" href="#content-calendar">View calendar preview</a> · <a class="link" href="samples/content-calendar-demo.csv">Open CSV in Excel</a></p></div>
 <div class="card"><h3>Sample Facebook Caption</h3><p>Practice caption writing focused on a clear message and audience engagement.</p><p><a class="link" href="samples/content-calendar-demo.csv">See caption examples in calendar</a></p></div>
 <div class="card"><h3>Spreadsheet & Data Entry</h3><p>Fictional customer database practice sample showing organized records and follow-up fields.</p><p><a class="link" href="samples/customer-database-demo.csv">Customer database</a></p></div>
 <div class="card"><h3>Admin Task Tracker</h3><p>Practice task list with priorities, due dates, status and next actions.</p><p><a class="link" href="samples/admin-task-tracker-demo.csv">View / download sample</a></p></div>\n<div class="card"><h3>Inbox Management Tracker</h3><p>Fictional inbox log for organizing incoming messages and follow-up actions.</p><p><a class="link" href="samples/inbox-tracker-demo.csv">View / download tracker</a> · <a class="link" href="samples/email-workflow-demo.md">Workflow guide</a></p></div>\n<div class="card"><h3>BuildMate Cons Calculator</h3><p>A personal web project demonstrating practical digital problem-solving. <a class="link" href="https://boyuragon1984-debug.github.io/buildmate/" target="_blank" rel="noopener">View project</a></p></div>
+</div>
+<div id="content-calendar" class="calendar-wrap">
+<div class="calendar-top"><strong>Weekly Social Media Content Calendar</strong><span>Practice sample · December 9–15, 2026</span></div>
+<div class="sheet-scroll"><table class="sheet" aria-label="Weekly social media content calendar">
+<thead><tr><th>DATE</th><th>DAY</th><th>TIME</th><th>PLATFORM</th><th>CONTENT PILLAR</th><th>POST TYPE</th><th>TOPIC / TASK</th><th>CAPTION DRAFT</th><th>STATUS</th></tr></thead>
+<tbody>
+<tr><td class="date">Dec 9, 2026</td><td>Wed</td><td>9:00 AM</td><td class="platform">Facebook</td><td>Community</td><td>Reel</td><td>Meet the team</td><td>Meet the people behind our small business. What would you like to know about us?</td><td><span class="status ready">Ready for review</span></td></tr>
+<tr><td class="date">Dec 10, 2026</td><td>Thu</td><td>12:00 PM</td><td class="platform">Instagram</td><td>Product</td><td>Carousel</td><td>Product highlights</td><td>Three little details that make this product special. Save this post for later.</td><td><span class="status planned">Planned</span></td></tr>
+<tr><td class="date">Dec 11, 2026</td><td>Fri</td><td>6:00 PM</td><td class="platform">TikTok</td><td>Education</td><td>Short video</td><td>Quick helpful tip</td><td>Here is one simple tip you can try today. Follow for more practical ideas.</td><td><span class="status planned">Planned</span></td></tr>
+<tr><td class="date">Dec 12, 2026</td><td>Sat</td><td>10:00 AM</td><td class="platform">Facebook</td><td>Engagement</td><td>Image</td><td>Weekend question</td><td>What is one thing you are looking forward to this weekend? Tell us below.</td><td><span class="status review">Needs caption review</span></td></tr>
+<tr><td class="date">Dec 13, 2026</td><td>Sun</td><td>5:00 PM</td><td class="platform">Instagram</td><td>Behind the scenes</td><td>Story</td><td>Sunday preparation</td><td>A little behind-the-scenes look at how we prepare for a new week.</td><td><span class="status planned">Planned</span></td></tr>
+<tr><td class="date">Dec 15, 2026</td><td>Tue</td><td>7:00 PM</td><td class="platform">Facebook</td><td>Promotion</td><td>Photo</td><td>Weekly featured item</td><td>Our featured item this week is ready. Send us a message to learn more.</td><td><span class="status planned">Planned</span></td></tr>
+</tbody></table></div>
+<div class="sheet-note">Demo data only. This preview is designed like a spreadsheet so clients can quickly scan the schedule. Download the CSV to open and edit the sample in Microsoft Excel or Google Sheets.</div>
 </div></div></section>
 <section class="alt"><div class="section"><h2>Creator Achievement</h2><div class="card"><div class="number">1.9M views</div><p>One of my own Facebook Reels reached 1.9 million views. This is a personal creator-account result, not a client campaign result.</p></div></div></section>
 <section><div class="section"><h2>Working Style</h2><div class="grid">
