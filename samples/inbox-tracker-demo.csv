@@ -1,0 +1,5 @@
+Message ID,Received Date,Channel,Sender,Subject,Priority,Status,Assigned Action,Reply Due
+MSG-001,2026-12-08,Email,Jordan Smith,Product information,Normal,Needs reply,Prepare response for review,2026-12-09
+MSG-002,2026-12-08,Facebook,Chris Taylor,Order status,High,Escalate,Forward to order support,2026-12-08
+MSG-003,2026-12-08,Instagram,Sam Rivera,Collaboration inquiry,Normal,New,Log details and flag for owner,2026-12-10
+MSG-004,2026-12-08,Email,Pat Lee,Thank you message,Low,Closed,No action required,
