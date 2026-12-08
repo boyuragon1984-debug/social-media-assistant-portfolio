@@ -1,0 +1,5 @@
+Task ID,Task,Category,Priority,Due Date,Status,Next Action
+TASK-001,Organize shared content folder,File management,Medium,2026-12-10,Not started,Create folders by month
+TASK-002,Update weekly content calendar,Social media admin,High,2026-12-09,In progress,Check approved post topics
+TASK-003,Review incoming messages,Inbox support,High,2026-12-09,Pending,Flag messages needing owner reply
+TASK-004,Prepare weekly activity summary,Reporting,Low,2026-12-13,Not started,Collect completed task counts
