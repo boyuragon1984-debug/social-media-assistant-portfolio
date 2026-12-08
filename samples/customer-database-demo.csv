@@ -1,0 +1,5 @@
+Record ID,Customer Name,Email,Phone,Status,Follow-up Date,Notes
+CUST-001,Alex Morgan,alex.morgan@example.com,000-000-0001,New,2026-12-10,Sample fictional record
+CUST-002,Jamie Lee,jamie.lee@example.com,000-000-0002,Contacted,2026-12-12,Sample fictional record
+CUST-003,Taylor Reed,taylor.reed@example.com,000-000-0003,Follow-up,2026-12-15,Sample fictional record
+CUST-004,Casey Park,casey.park@example.com,000-000-0004,Completed,,Sample fictional record
