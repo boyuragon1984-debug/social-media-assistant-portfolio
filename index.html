@@ -31,6 +31,22 @@ small{color:var(--muted)}
 .status{display:inline-block;padding:4px 8px;border-radius:5px;font-size:11px;font-weight:700;white-space:nowrap}
 .status.planned{background:#fff2cc;color:#805b00}.status.ready{background:#dceeff;color:#14518a}.status.review{background:#eee5ff;color:#5a3692}
 .sheet-note{padding:12px 16px;color:#607086;font-size:12px;background:#f8fafc;border-top:1px solid #e1e7ee}
+.demo-section{padding:44px 22px}.demo-section:nth-of-type(even){background:#fff}
+.demo-intro{max-width:780px;color:var(--muted);margin:0 0 18px}
+.demo-table{width:100%;min-width:760px;border-collapse:collapse;font-size:13px;line-height:1.45}
+.demo-table th{background:#eaf1f8;color:#263b55;text-align:left;padding:12px 10px;border:1px solid #d5dee8;white-space:nowrap}
+.demo-table td{padding:12px 10px;border:1px solid #e1e7ee;vertical-align:top;background:#fff}
+.demo-table tbody tr:nth-child(even) td{background:#fbfdff}
+.demo-table .strong{font-weight:700;color:#193b69;white-space:nowrap}
+.status.pending{background:#fff2cc;color:#805b00}.status.progress{background:#dceeff;color:#14518a}.status.closed{background:#e5f4e9;color:#21643a}.status.high{background:#ffe4e4;color:#9b2525}.status.medium{background:#fff2cc;color:#805b00}.status.low{background:#eaf1f8;color:#45566c}
+.sample-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:16px;margin-top:18px}
+.sample-card{background:#fff;border:1px solid var(--line);border-radius:14px;padding:20px;box-shadow:0 5px 18px #10233f0a}
+.sample-card .eyebrow{font-size:11px;letter-spacing:1px;text-transform:uppercase;color:var(--blue);font-weight:bold}
+.sample-card h3{margin:8px 0}.sample-card p{color:var(--muted);margin:0}
+.caption-preview{border-left:4px solid var(--blue);background:#f7faff;padding:14px 16px;border-radius:8px;margin-top:12px;color:#263b55}
+.section-link{display:inline-block;margin-top:14px;font-weight:bold;color:var(--blue);text-decoration:none}
+@media(max-width:600px){.demo-section{padding:34px 18px}}
+
 @media(max-width:600px){header{padding-top:46px}section{padding:34px 18px}}
 </style>
 </head>
@@ -61,9 +77,9 @@ small{color:var(--muted)}
 <div class="card"><h3>AI Drama Video – CapCut</h3><p>Personal creative video project using AI-generated visuals and CapCut editing.</p></div>
 <div class="card"><h3>Excel-Style Content Calendar</h3><p>A spreadsheet-style weekly planner with dates, times, platforms, captions and posting status.</p><p><a class="link" href="#content-calendar">View calendar preview</a> · <a class="link" href="samples/content-calendar-demo.csv">Open CSV in Excel</a></p></div>
 <div class="card"><h3>Sample Facebook Caption</h3><p>Practice caption writing focused on a clear message and audience engagement.</p><p><a class="link" href="samples/content-calendar-demo.csv">See caption examples in calendar</a></p></div>
-<div class="card"><h3>Spreadsheet & Data Entry</h3><p>Fictional customer database practice sample showing organized records and follow-up fields.</p><p><a class="link" href="samples/customer-database-demo.csv">Open database sample</a></p></div>
-<div class="card"><h3>Admin Task Tracker</h3><p>Practice task list with priorities, due dates, status and next actions.</p><p><a class="link" href="samples/admin-task-tracker-demo.csv">Open task sample</a></p></div>
-<div class="card"><h3>Inbox Management Tracker</h3><p>Fictional inbox log for organizing incoming messages and follow-up actions.</p><p><a class="link" href="samples/inbox-tracker-demo.csv">Open inbox tracker</a> · <a class="link" href="samples/email-workflow-demo.md">Workflow guide</a></p></div>
+<div class="card"><h3>Spreadsheet & Data Entry</h3><p>Fictional customer database practice sample showing organized records and follow-up fields.</p><p><a class="link" href="#spreadsheet-demo">View table preview</a> · <a class="link" href="samples/customer-database-demo.csv">Download CSV</a></p></div>
+<div class="card"><h3>Admin Task Tracker</h3><p>Practice task list with priorities, due dates, status and next actions.</p><p><a class="link" href="#task-tracker">View task board</a> · <a class="link" href="samples/admin-task-tracker-demo.csv">Download CSV</a></p></div>
+<div class="card"><h3>Inbox Management Tracker</h3><p>Fictional inbox log for organizing incoming messages and follow-up actions.</p><p><a class="link" href="#inbox-management">View inbox preview</a> · <a class="link" href="samples/inbox-tracker-demo.csv">Download CSV</a></p></div>
 <div class="card"><h3>BuildMate Cons Calculator</h3><p>A personal web project demonstrating practical digital problem-solving. <a class="link" href="https://boyuragon1984-debug.github.io/buildmate/" target="_blank" rel="noopener">View project</a></p></div>
 </div></div></section>
 <section class="alt" id="content-calendar"><div class="section"><h2>Calendar Management</h2><p class="lead">Practice content calendar showing how I organize publishing dates, times, platforms, content topics, caption drafts and approval status.</p>
@@ -76,6 +92,34 @@ small{color:var(--muted)}
 <tr><td class="date">Dec 15</td><td>Tue</td><td>7:00 PM</td><td class="platform">Facebook</td><td>Promotion</td><td>Photo</td><td>Weekly featured item</td><td>Our featured item this week is ready. Send us a message to learn more.</td><td><span class="status planned">Planned</span></td></tr>
 </tbody></table></div><div class="sheet-note">All entries are fictional practice data. The calendar can be downloaded as a CSV file and opened in Excel or Google Sheets.</div></div>
 <p style="margin-top:16px"><a class="link" href="samples/content-calendar-demo.csv" download>Download content calendar (CSV)</a></p></div></section>
+
+<section class="demo-section" id="spreadsheet-demo"><div class="section"><h2>Spreadsheet & Data Entry</h2><p class="demo-intro">A clean customer-record spreadsheet sample showing organized information, contact status and follow-up dates. All names and details below are fictional.</p>
+<div class="calendar-wrap"><div class="calendar-top"><strong>Customer Database · Practice Spreadsheet</strong><span>4 sample records · CSV format</span></div><div class="sheet-scroll"><table class="demo-table"><thead><tr><th>RECORD ID</th><th>CUSTOMER NAME</th><th>EMAIL</th><th>PHONE</th><th>STATUS</th><th>FOLLOW-UP DATE</th><th>NOTES</th></tr></thead><tbody>
+<tr><td class="strong">CUST-001</td><td>Alex Morgan</td><td>alex.morgan@example.com</td><td>000-000-0001</td><td><span class="status ready">New</span></td><td>Dec 10, 2026</td><td>Fictional sample record</td></tr>
+<tr><td class="strong">CUST-002</td><td>Jamie Lee</td><td>jamie.lee@example.com</td><td>000-000-0002</td><td><span class="status progress">Contacted</span></td><td>Dec 12, 2026</td><td>Fictional sample record</td></tr>
+<tr><td class="strong">CUST-003</td><td>Taylor Reed</td><td>taylor.reed@example.com</td><td>000-000-0003</td><td><span class="status pending">Follow-up</span></td><td>Dec 15, 2026</td><td>Fictional sample record</td></tr>
+<tr><td class="strong">CUST-004</td><td>Casey Park</td><td>casey.park@example.com</td><td>000-000-0004</td><td><span class="status closed">Completed</span></td><td>—</td><td>Fictional sample record</td></tr>
+</tbody></table></div><div class="sheet-note">Practice data only. No real customer information is displayed.</div></div><p><a class="section-link" href="samples/customer-database-demo.csv" download>Download spreadsheet sample (CSV) →</a></p></div></section>
+<section class="demo-section alt" id="task-tracker"><div class="section"><h2>Admin Task Tracker</h2><p class="demo-intro">A task-management view that helps track priorities, deadlines, progress and the next action for each task.</p>
+<div class="calendar-wrap"><div class="calendar-top"><strong>Weekly Admin Task Board</strong><span>Practice sample · December 2026</span></div><div class="sheet-scroll"><table class="demo-table"><thead><tr><th>TASK ID</th><th>TASK</th><th>CATEGORY</th><th>PRIORITY</th><th>DUE DATE</th><th>STATUS</th><th>NEXT ACTION</th></tr></thead><tbody>
+<tr><td class="strong">TASK-001</td><td>Organize shared content folder</td><td>File management</td><td><span class="status medium">Medium</span></td><td>Dec 10</td><td><span class="status pending">Not started</span></td><td>Create folders by month</td></tr>
+<tr><td class="strong">TASK-002</td><td>Update weekly content calendar</td><td>Social media admin</td><td><span class="status high">High</span></td><td>Dec 9</td><td><span class="status progress">In progress</span></td><td>Check approved post topics</td></tr>
+<tr><td class="strong">TASK-003</td><td>Review incoming messages</td><td>Inbox support</td><td><span class="status high">High</span></td><td>Dec 9</td><td><span class="status pending">Pending</span></td><td>Flag messages needing owner reply</td></tr>
+<tr><td class="strong">TASK-004</td><td>Prepare weekly activity summary</td><td>Reporting</td><td><span class="status low">Low</span></td><td>Dec 13</td><td><span class="status pending">Not started</span></td><td>Collect completed task counts</td></tr>
+</tbody></table></div><div class="sheet-note">Sample tasks are fictional and demonstrate a simple administrative workflow.</div></div><p><a class="section-link" href="samples/admin-task-tracker-demo.csv" download>Download task tracker (CSV) →</a></p></div></section>
+<section class="demo-section" id="inbox-management"><div class="section"><h2>Inbox Management</h2><p class="demo-intro">A sample inbox log for sorting incoming messages, identifying urgent items, assigning follow-up actions and tracking reply deadlines. All senders and scenarios are fictional.</p>
+<div class="calendar-wrap"><div class="calendar-top"><strong>Inbox & Message Follow-up Tracker</strong><span>Email · Facebook · Instagram</span></div><div class="sheet-scroll"><table class="demo-table"><thead><tr><th>MESSAGE ID</th><th>DATE</th><th>CHANNEL</th><th>SENDER</th><th>SUBJECT</th><th>PRIORITY</th><th>STATUS</th><th>NEXT ACTION</th><th>REPLY DUE</th></tr></thead><tbody>
+<tr><td class="strong">MSG-001</td><td>Dec 8</td><td>Email</td><td>Jordan Smith</td><td>Product information</td><td><span class="status medium">Normal</span></td><td><span class="status pending">Needs reply</span></td><td>Prepare response for review</td><td>Dec 9</td></tr>
+<tr><td class="strong">MSG-002</td><td>Dec 8</td><td>Facebook</td><td>Chris Taylor</td><td>Order status</td><td><span class="status high">High</span></td><td><span class="status review">Escalate</span></td><td>Forward to order support</td><td>Dec 8</td></tr>
+<tr><td class="strong">MSG-003</td><td>Dec 8</td><td>Instagram</td><td>Sam Rivera</td><td>Collaboration inquiry</td><td><span class="status medium">Normal</span></td><td><span class="status ready">New</span></td><td>Log details and flag for owner</td><td>Dec 10</td></tr>
+<tr><td class="strong">MSG-004</td><td>Dec 8</td><td>Email</td><td>Pat Lee</td><td>Thank you message</td><td><span class="status low">Low</span></td><td><span class="status closed">Closed</span></td><td>No action required</td><td>—</td></tr>
+</tbody></table></div><div class="sheet-note">Routine replies are drafted for approval. Complaints, payment matters and sensitive requests are escalated to the business owner.</div></div><p><a class="section-link" href="samples/inbox-tracker-demo.csv" download>Download inbox tracker (CSV) →</a> · <a class="section-link" href="samples/email-workflow-demo.md">Read inbox workflow →</a></p></div></section>
+<section class="demo-section alt" id="content-samples"><div class="section"><h2>Social Media Content Samples</h2><p class="demo-intro">Examples of caption writing and content ideas for different platforms. These are practice drafts for a fictional small business and should be reviewed before publishing.</p>
+<div class="sample-grid">
+<div class="sample-card"><div class="eyebrow">Facebook · Community</div><h3>Meet the Team</h3><p>Goal: Build connection and invite comments.</p><div class="caption-preview">Meet the people behind our small business! We love serving our community. What would you like to know about us? Tell us in the comments.</div></div>
+<div class="sample-card"><div class="eyebrow">Instagram · Product</div><h3>Product Highlights</h3><p>Goal: Showcase product details and encourage saves.</p><div class="caption-preview">Three little details that make this product special. Swipe through, choose your favorite, and save this post for later!</div></div>
+<div class="sample-card"><div class="eyebrow">TikTok · Helpful Tip</div><h3>Quick Helpful Tip</h3><p>Goal: Share a simple useful idea in a short video.</p><div class="caption-preview">Here is one simple tip you can try today. Follow for more practical ideas and quick guides!</div></div>
+</div><div class="sheet-note" style="margin-top:16px">Caption examples are original practice drafts, not published client campaigns.</div></div></section>
 <section class="alt"><div class="section"><h2>Creator Achievement</h2><div class="card"><div class="number">1.9M views</div><p>One of my own Facebook Reels reached 1.9 million views. This is a personal creator-account result, not a client campaign result.</p></div></div></section>
 <section><div class="section"><h2>Working Style</h2><div class="grid">
 <div class="card"><h3>Organized</h3><p>I follow instructions and keep content and files organized.</p></div>
