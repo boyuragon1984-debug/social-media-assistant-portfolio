@@ -46,6 +46,18 @@ small{color:var(--muted)}
 .caption-preview{border-left:4px solid var(--blue);background:#f7faff;padding:14px 16px;border-radius:8px;margin-top:12px;color:#263b55}
 .section-link{display:inline-block;margin-top:14px;font-weight:bold;color:var(--blue);text-decoration:none}
 @media(max-width:600px){.demo-section{padding:34px 18px}}
+.creative-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:18px;margin-top:20px}
+.poster{min-height:300px;border-radius:16px;padding:26px;background:linear-gradient(145deg,#fff2d8,#f3c17b);display:flex;flex-direction:column;justify-content:space-between;color:#5b321d;box-shadow:0 8px 22px #10233f18}
+.poster .brand{font-size:12px;font-weight:800;letter-spacing:2px;text-transform:uppercase}
+.poster .headline{font-family:Georgia,serif;font-size:36px;line-height:1.05;font-weight:bold;max-width:260px}
+.poster .subline{font-size:14px;max-width:230px}
+.poster .cta{align-self:flex-start;background:#6a3d24;color:white;border-radius:30px;padding:9px 16px;font-size:12px;font-weight:bold}
+.reel-preview{min-height:300px;border-radius:16px;background:linear-gradient(160deg,#12233e,#345f8b 55%,#e5a75c);color:white;padding:22px;display:flex;flex-direction:column;justify-content:space-between;box-shadow:0 8px 22px #10233f18}
+.reel-top{font-size:11px;letter-spacing:1.5px;text-transform:uppercase;color:#dceaff}
+.reel-play{width:62px;height:62px;border:2px solid #fff;border-radius:50%;display:grid;place-items:center;margin:auto;font-size:24px}
+.reel-title{font-size:27px;line-height:1.1;font-weight:bold;max-width:250px}
+.reel-steps{display:flex;gap:7px}.reel-steps span{height:5px;background:#dceaff;border-radius:9px;flex:1}
+
 
 @media(max-width:600px){header{padding-top:46px}section{padding:34px 18px}}
 </style>
@@ -73,10 +85,10 @@ small{color:var(--muted)}
 </div></div></section>
 <section id="work"><div class="section"><h2>Selected Work</h2><p class="lead">A selection of personal and practice projects. Practice samples are identified honestly and are not presented as client work.</p>
 <div class="grid">
-<div class="card"><h3>Sunrise Bakeshop Canva Design</h3><p>Sample promotional visual created as a design practice project.</p></div>
-<div class="card"><h3>AI Drama Video – CapCut</h3><p>Personal creative video project using AI-generated visuals and CapCut editing.</p></div>
+<div class="card"><h3>Sunrise Bakeshop Canva Design</h3><p>Sample promotional visual created as a design practice project.</p><p><a class="link" href="#creative-work">View design preview</a></p></div>
+<div class="card"><h3>AI Drama Video – CapCut</h3><p>Personal creative video project using AI-generated visuals and CapCut editing.</p><p><a class="link" href="#creative-work">View editing showcase</a></p></div>
 <div class="card"><h3>Excel-Style Content Calendar</h3><p>A spreadsheet-style weekly planner with dates, times, platforms, captions and posting status.</p><p><a class="link" href="#content-calendar">View calendar preview</a> · <a class="link" href="samples/content-calendar-demo.csv">Open CSV in Excel</a></p></div>
-<div class="card"><h3>Sample Facebook Caption</h3><p>Practice caption writing focused on a clear message and audience engagement.</p><p><a class="link" href="samples/content-calendar-demo.csv">See caption examples in calendar</a></p></div>
+<div class="card"><h3>Sample Facebook Caption</h3><p>Practice caption writing focused on a clear message and audience engagement.</p><p><a class="link" href="#content-samples">View caption samples</a></p></div>
 <div class="card"><h3>Spreadsheet & Data Entry</h3><p>Fictional customer database practice sample showing organized records and follow-up fields.</p><p><a class="link" href="#spreadsheet-demo">View table preview</a> · <a class="link" href="samples/customer-database-demo.csv">Download CSV</a></p></div>
 <div class="card"><h3>Admin Task Tracker</h3><p>Practice task list with priorities, due dates, status and next actions.</p><p><a class="link" href="#task-tracker">View task board</a> · <a class="link" href="samples/admin-task-tracker-demo.csv">Download CSV</a></p></div>
 <div class="card"><h3>Inbox Management Tracker</h3><p>Fictional inbox log for organizing incoming messages and follow-up actions.</p><p><a class="link" href="#inbox-management">View inbox preview</a> · <a class="link" href="samples/inbox-tracker-demo.csv">Download CSV</a></p></div>
@@ -120,6 +132,12 @@ small{color:var(--muted)}
 <div class="sample-card"><div class="eyebrow">Instagram · Product</div><h3>Product Highlights</h3><p>Goal: Showcase product details and encourage saves.</p><div class="caption-preview">Three little details that make this product special. Swipe through, choose your favorite, and save this post for later!</div></div>
 <div class="sample-card"><div class="eyebrow">TikTok · Helpful Tip</div><h3>Quick Helpful Tip</h3><p>Goal: Share a simple useful idea in a short video.</p><div class="caption-preview">Here is one simple tip you can try today. Follow for more practical ideas and quick guides!</div></div>
 </div><div class="sheet-note" style="margin-top:16px">Caption examples are original practice drafts, not published client campaigns.</div></div></section>
+
+<section class="demo-section" id="creative-work"><div class="section"><h2>Canva Design & Video Editing Showcase</h2><p class="demo-intro">Visual practice previews for social media design and short-form video presentation. The bakery graphic below is a sample concept; the video panel is a project-cover preview, not a playable video file.</p>
+<div class="creative-grid">
+<div class="sample-card"><div class="eyebrow">Canva · Practice design concept</div><div class="poster"><div class="brand">Sunrise Bakeshop</div><div><div class="headline">Freshly baked. Made with love.</div><p class="subline">A little sweetness makes every day better.</p></div><div class="cta">ORDER TODAY</div></div><h3 style="margin-top:14px">Promotional Social Media Graphic</h3><p>Sample layout for a small-bakery promotion, using a clear headline, supporting message and call to action.</p></div>
+<div class="sample-card"><div class="eyebrow">CapCut · Personal video project</div><div class="reel-preview"><div class="reel-top">Short-form video · 9:16 concept cover</div><div class="reel-play">▶</div><div><div class="reel-title">AI Drama Video</div><p style="color:#e3edfa;margin:8px 0 12px">Story-led visual sequence · Edited with CapCut</p><div class="reel-steps"><span></span><span></span><span></span></div></div></div><h3 style="margin-top:14px">Video Editing Project Cover</h3><p>Cover-style preview for a personal creative project. The original video itself is not embedded in this portfolio yet.</p></div>
+</div></div></section>
 <section class="alt"><div class="section"><h2>Creator Achievement</h2><div class="card"><div class="number">1.9M views</div><p>One of my own Facebook Reels reached 1.9 million views. This is a personal creator-account result, not a client campaign result.</p></div></div></section>
 <section><div class="section"><h2>Working Style</h2><div class="grid">
 <div class="card"><h3>Organized</h3><p>I follow instructions and keep content and files organized.</p></div>
